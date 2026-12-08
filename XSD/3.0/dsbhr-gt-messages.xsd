@@ -239,7 +239,7 @@ Explanation: Wanneer de ondergrond niet uit grond maar uit gesteente bestaat, wo
                   </xs:annotation>
                </xs:element>
                <xs:element name="descriptionProcedure"
-                  type="bhrgtcom:DeterminationProcedurePropertyType"
+                  type="bhrgtcom:DescriptionProcedurePropertyType"
                   minOccurs="0"
                   maxOccurs="1">
                   <xs:annotation>
@@ -641,7 +641,7 @@ Explanation: Wanneer de ondergrond niet uit grond maar uit gesteente bestaat, wo
             maxOccurs="1"
             name="objectRegistrationTime"
             nillable="false"
-            type="brocom:DatePeriodType" />
+            type="xs:dateTime" />
          <xs:element name="registrationStatus"
             type="bhrgtcom:RegistrationStatusPropertyType"
             minOccurs="1"
@@ -650,12 +650,12 @@ Explanation: Wanneer de ondergrond niet uit grond maar uit gesteente bestaat, wo
             maxOccurs="1"
             name="latestAdditionTime"
             nillable="false"
-            type="brocom:DatePeriodType" />
+            type="xs:dateTime" />
          <xs:element minOccurs="0"
             maxOccurs="1"
             name="registrationCompletionTime"
             nillable="false"
-            type="brocom:DatePeriodType" />
+            type="xs:dateTime" />
          <xs:element name="corrected"
             type="brocom:IndicationYesNoType"
             minOccurs="1"
@@ -664,7 +664,7 @@ Explanation: Wanneer de ondergrond niet uit grond maar uit gesteente bestaat, wo
             maxOccurs="1"
             name="latestCorrectionTime"
             nillable="false"
-            type="brocom:DatePeriodType" />
+            type="xs:dateTime" />
          <xs:element name="underReview"
             type="brocom:IndicationYesNoType"
             minOccurs="1"
@@ -673,7 +673,7 @@ Explanation: Wanneer de ondergrond niet uit grond maar uit gesteente bestaat, wo
             maxOccurs="1"
             name="underReviewTime"
             nillable="false"
-            type="brocom:DatePeriodType" />
+            type="xs:dateTime" />
          <xs:element name="deregistered"
             type="brocom:IndicationYesNoType"
             minOccurs="1"
@@ -682,7 +682,7 @@ Explanation: Wanneer de ondergrond niet uit grond maar uit gesteente bestaat, wo
             maxOccurs="1"
             name="deregistrationTime"
             nillable="false"
-            type="brocom:DatePeriodType" />
+            type="xs:dateTime" />
          <xs:element name="reregistered"
             type="brocom:IndicationYesNoType"
             minOccurs="1"
@@ -691,7 +691,7 @@ Explanation: Wanneer de ondergrond niet uit grond maar uit gesteente bestaat, wo
             maxOccurs="1"
             name="reregistrationTime"
             nillable="false"
-            type="brocom:DatePeriodType" />
+            type="xs:dateTime" />
       </xs:sequence>
    </xs:complexType>
    <xs:complexType name="SamplingQualityOverviewType">

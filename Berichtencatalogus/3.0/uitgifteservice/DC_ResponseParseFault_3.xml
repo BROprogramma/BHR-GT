@@ -14,9 +14,10 @@
                 <dsbhrgt:parseFault
                     xmlns:dsbhrgt="http://www.broservices.nl/xsd/dsbhr-gt/3"
                     xmlns:brocom="http://www.broservices.nl/xsd/brocommon/3"
+                    xmlns:bhrgtcom="http://www.broservices.nl/xsd/bhrgtcommon/3"
                     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                     xsi:schemaLocation="http://www.broservices.nl/xsd/dsbhr-gt/3 ../../XSD/dsbhr-gt-messages.xsd">
-                <!--
+                    <!--
                     xsi:schemaLocation="http://www.broservices.nl/xsd/dsbhr-gt/3 https://schema.broservices.nl/xsd/dsbhr-gt/3/dsbhr-gt-messages.xsd">
                 -->
                     <brocom:abortTime>2017-06-23T09:59:49+01:00</brocom:abortTime>

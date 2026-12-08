@@ -2917,7 +2917,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:BackfillMaterial" />
+                              fixed="urn:bro:bhrgt:BackfillMaterial" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -2936,7 +2936,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DepositionalEnvironment" />
+                              fixed="urn:bro:bhrgt:DepositionalEnvironment" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -2955,7 +2955,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:AnalysisProcedure" />
+                              fixed="urn:bro:bhrgt:AnalysisProcedure" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -2974,7 +2974,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SamplerType" />
+                              fixed="urn:bro:bhrgt:SamplerType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -2993,7 +2993,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DrainageStripCoverage" />
+                              fixed="urn:bro:bhrgt:DrainageStripCoverage" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3012,7 +3012,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MottleCoverage" />
+                              fixed="urn:bro:bhrgt:MottleCoverage" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3031,7 +3031,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SamplingQuality" />
+                              fixed="urn:bro:bhrgt:SamplingQuality" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3050,7 +3050,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SamplingMethod" />
+                              fixed="urn:bro:bhrgt:SamplingMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3069,7 +3069,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SamplingProcedure" />
+                              fixed="urn:bro:bhrgt:SamplingProcedure" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3088,7 +3088,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DeterminationDiameter" />
+                              fixed="urn:bro:bhrgt:DeterminationDiameter" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3107,7 +3107,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DeterminationMethod" />
+                              fixed="urn:bro:bhrgt:DeterminationMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3126,7 +3126,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:EquivalentMassDeterminationMethod" />
+                              fixed="urn:bro:bhrgt:EquivalentMassDeterminationMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3145,7 +3145,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DeterminationProcedure" />
+                              fixed="urn:bro:bhrgt:DeterminationProcedure" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3164,7 +3164,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:WayOfDetermination" />
+                              fixed="urn:bro:bhrgt:WayOfDetermination" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3183,7 +3183,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DescribedMaterial" />
+                              fixed="urn:bro:bhrgt:DescribedMaterial" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3202,7 +3202,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DescriptionQuality" />
+                              fixed="urn:bro:bhrgt:DescriptionQuality" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3221,7 +3221,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DescriptionLocation" />
+                              fixed="urn:bro:bhrgt:DescriptionLocation" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3240,7 +3240,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DescriptionProcedure" />
+                              fixed="urn:bro:bhrgt:DescriptionProcedure" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3259,7 +3259,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:TertiaryConstituent" />
+                              fixed="urn:bro:bhrgt:TertiaryConstituent" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3278,7 +3278,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:TertiaryRockConstituent" />
+                              fixed="urn:bro:bhrgt:TertiaryRockConstituent" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3297,7 +3297,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MaterialIrregularity" />
+                              fixed="urn:bro:bhrgt:MaterialIrregularity" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3316,7 +3316,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:PerformanceIrregularity" />
+                              fixed="urn:bro:bhrgt:PerformanceIrregularity" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3335,7 +3335,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SpecialMaterial" />
+                              fixed="urn:bro:bhrgt:SpecialMaterial" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3354,7 +3354,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SoilUse" />
+                              fixed="urn:bro:bhrgt:SoilUse" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3373,7 +3373,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:BoringProcedure" />
+                              fixed="urn:bro:bhrgt:BoringProcedure" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3392,7 +3392,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:BoringTechnique" />
+                              fixed="urn:bro:bhrgt:BoringTechnique" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3411,7 +3411,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:ApertureClass" />
+                              fixed="urn:bro:bhrgt:ApertureClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3430,7 +3430,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:CasingMaterial" />
+                              fixed="urn:bro:bhrgt:CasingMaterial" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3449,7 +3449,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:CementType" />
+                              fixed="urn:bro:bhrgt:CementType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3468,7 +3468,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:FineSoilConsistency" />
+                              fixed="urn:bro:bhrgt:FineSoilConsistency" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3487,7 +3487,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:OrganicSoilConsistency" />
+                              fixed="urn:bro:bhrgt:OrganicSoilConsistency" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3506,7 +3506,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:ConsolidationMethod" />
+                              fixed="urn:bro:bhrgt:ConsolidationMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3525,7 +3525,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:ConusType" />
+                              fixed="urn:bro:bhrgt:ConusType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3544,7 +3544,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:CoordinateTransformation" />
+                              fixed="urn:bro:bhrgt:CoordinateTransformation" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3563,7 +3563,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:CorrectionMethod" />
+                              fixed="urn:bro:bhrgt:CorrectionMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3582,7 +3582,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Disintegration" />
+                              fixed="urn:bro:bhrgt:Disintegration" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3601,7 +3601,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DispersedInhomogeneity" />
+                              fixed="urn:bro:bhrgt:DispersedInhomogeneity" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3620,7 +3620,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DispersionMethod" />
+                              fixed="urn:bro:bhrgt:DispersionMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3639,7 +3639,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DryingTemperature" />
+                              fixed="urn:bro:bhrgt:DryingTemperature" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3658,7 +3658,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DryingPeriod" />
+                              fixed="urn:bro:bhrgt:DryingPeriod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3677,7 +3677,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:FineGravelContentClass" />
+                              fixed="urn:bro:bhrgt:FineGravelContentClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3696,7 +3696,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:FractionDistributionLab" />
+                              fixed="urn:bro:bhrgt:FractionDistributionLab" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3715,7 +3715,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:UsedMedium" />
+                              fixed="urn:bro:bhrgt:UsedMedium" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3734,7 +3734,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Interbedding" />
+                              fixed="urn:bro:bhrgt:Interbedding" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3753,7 +3753,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Bedding" />
+                              fixed="urn:bro:bhrgt:Bedding" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3772,7 +3772,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:GeologicalPeriod" />
+                              fixed="urn:bro:bhrgt:GeologicalPeriod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3791,7 +3791,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:GeotechnicalDepositionalCharacteristic" />
+                              fixed="urn:bro:bhrgt:GeotechnicalDepositionalCharacteristic" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3810,7 +3810,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:GeotechnicalSoilName" />
+                              fixed="urn:bro:bhrgt:GeotechnicalSoilName" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3829,7 +3829,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:RockType" />
+                              fixed="urn:bro:bhrgt:RockType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3848,7 +3848,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:BoundaryPositioningMethod" />
+                              fixed="urn:bro:bhrgt:BoundaryPositioningMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3867,7 +3867,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:PreconsolidationStressDeterminationMethod" />
+                              fixed="urn:bro:bhrgt:PreconsolidationStressDeterminationMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3886,7 +3886,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:GravelContentClassNEN5104" />
+                              fixed="urn:bro:bhrgt:GravelContentClassNEN5104" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3905,7 +3905,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:GravelMedianClass" />
+                              fixed="urn:bro:bhrgt:GravelMedianClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3924,7 +3924,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SoilNameNEN5104" />
+                              fixed="urn:bro:bhrgt:SoilNameNEN5104" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3943,7 +3943,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SizeFraction" />
+                              fixed="urn:bro:bhrgt:SizeFraction" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3962,7 +3962,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Angularity" />
+                              fixed="urn:bro:bhrgt:Angularity" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -3981,7 +3981,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:VoidDistribution" />
+                              fixed="urn:bro:bhrgt:VoidDistribution" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4000,7 +4000,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SampleContainerVolume" />
+                              fixed="urn:bro:bhrgt:SampleContainerVolume" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4019,7 +4019,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DeliveryContext" />
+                              fixed="urn:bro:bhrgt:DeliveryContext" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4038,7 +4038,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SurveyPurpose" />
+                              fixed="urn:bro:bhrgt:SurveyPurpose" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4057,7 +4057,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SurveyProcedure" />
+                              fixed="urn:bro:bhrgt:SurveyProcedure" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4076,7 +4076,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:CarbonateContentClass" />
+                              fixed="urn:bro:bhrgt:CarbonateContentClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4095,7 +4095,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Colour" />
+                              fixed="urn:bro:bhrgt:Colour" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4114,7 +4114,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:PositionOnGroundBody" />
+                              fixed="urn:bro:bhrgt:PositionOnGroundBody" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4133,7 +4133,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:LithostratigraphicUnit" />
+                              fixed="urn:bro:bhrgt:LithostratigraphicUnit" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4152,7 +4152,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:LocalVerticalReferencePoint" />
+                              fixed="urn:bro:bhrgt:LocalVerticalReferencePoint" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4171,7 +4171,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MakingMethod" />
+                              fixed="urn:bro:bhrgt:MakingMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4190,7 +4190,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MassPercentageClass" />
+                              fixed="urn:bro:bhrgt:MassPercentageClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4209,7 +4209,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MediumCoarseGravelContentClass" />
+                              fixed="urn:bro:bhrgt:MediumCoarseGravelContentClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4228,7 +4228,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:HorizontalPositioningMethod" />
+                              fixed="urn:bro:bhrgt:HorizontalPositioningMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4247,7 +4247,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:FluidMudLayerPositioningMethod" />
+                              fixed="urn:bro:bhrgt:FluidMudLayerPositioningMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4266,7 +4266,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:VerticalPositioningMethod" />
+                              fixed="urn:bro:bhrgt:VerticalPositioningMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4285,7 +4285,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SampleQuality" />
+                              fixed="urn:bro:bhrgt:SampleQuality" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4304,7 +4304,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SampleMoistness" />
+                              fixed="urn:bro:bhrgt:SampleMoistness" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4323,7 +4323,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MunsellHue" />
+                              fixed="urn:bro:bhrgt:MunsellHue" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4342,7 +4342,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MunsellValue" />
+                              fixed="urn:bro:bhrgt:MunsellValue" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4361,7 +4361,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MunsellChroma" />
+                              fixed="urn:bro:bhrgt:MunsellChroma" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4380,7 +4380,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:EventName" />
+                              fixed="urn:bro:bhrgt:EventName" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4399,7 +4399,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:AccuracyClassDepthDetermination" />
+                              fixed="urn:bro:bhrgt:AccuracyClassDepthDetermination" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4418,7 +4418,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:EstimationAccuracyClass" />
+                              fixed="urn:bro:bhrgt:EstimationAccuracyClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4437,7 +4437,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Decomposition" />
+                              fixed="urn:bro:bhrgt:Decomposition" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4456,7 +4456,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:PorousDiscSurfaceType" />
+                              fixed="urn:bro:bhrgt:PorousDiscSurfaceType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4475,7 +4475,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:InfillMaterial" />
+                              fixed="urn:bro:bhrgt:InfillMaterial" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4494,7 +4494,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:OrganicMatterContentClass" />
+                              fixed="urn:bro:bhrgt:OrganicMatterContentClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4513,7 +4513,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:OrganicMatterContentClassNEN5104" />
+                              fixed="urn:bro:bhrgt:OrganicMatterContentClassNEN5104" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4532,7 +4532,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DepositionalAge" />
+                              fixed="urn:bro:bhrgt:DepositionalAge" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4551,7 +4551,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DrainageStripOrientation" />
+                              fixed="urn:bro:bhrgt:DrainageStripOrientation" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4570,7 +4570,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:NoDescriptionReason" />
+                              fixed="urn:bro:bhrgt:NoDescriptionReason" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4589,7 +4589,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:CRS" />
+                              fixed="urn:bro:bhrgt:CRS" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4608,7 +4608,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:RegistrationStatus" />
+                              fixed="urn:bro:bhrgt:RegistrationStatus" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4627,7 +4627,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Roughness" />
+                              fixed="urn:bro:bhrgt:Roughness" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4646,7 +4646,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:ShellMaterialAppearance" />
+                              fixed="urn:bro:bhrgt:ShellMaterialAppearance" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4665,7 +4665,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:ShellType" />
+                              fixed="urn:bro:bhrgt:ShellType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4684,7 +4684,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Sphericity" />
+                              fixed="urn:bro:bhrgt:Sphericity" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4703,7 +4703,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:GravelType" />
+                              fixed="urn:bro:bhrgt:GravelType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4722,7 +4722,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:FlushingAdditive" />
+                              fixed="urn:bro:bhrgt:FlushingAdditive" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4741,7 +4741,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Stability" />
+                              fixed="urn:bro:bhrgt:Stability" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4760,7 +4760,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:StepType" />
+                              fixed="urn:bro:bhrgt:StepType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4779,7 +4779,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:StrengthClass" />
+                              fixed="urn:bro:bhrgt:StrengthClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4798,7 +4798,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:StiffnessClassMembrane" />
+                              fixed="urn:bro:bhrgt:StiffnessClassMembrane" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4817,7 +4817,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:StopCriterion" />
+                              fixed="urn:bro:bhrgt:StopCriterion" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4836,7 +4836,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:StopCriterionDetermination" />
+                              fixed="urn:bro:bhrgt:StopCriterionDetermination" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4855,7 +4855,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:OrganicSoilTexture" />
+                              fixed="urn:bro:bhrgt:OrganicSoilTexture" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4874,7 +4874,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:TemporaryChange" />
+                              fixed="urn:bro:bhrgt:TemporaryChange" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4893,7 +4893,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:UsedOpticalModel" />
+                              fixed="urn:bro:bhrgt:UsedOpticalModel" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4912,7 +4912,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:PeatTensileStrength" />
+                              fixed="urn:bro:bhrgt:PeatTensileStrength" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4931,7 +4931,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:AnalysisType" />
+                              fixed="urn:bro:bhrgt:AnalysisType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4950,7 +4950,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:DiscontinuityType" />
+                              fixed="urn:bro:bhrgt:DiscontinuityType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4969,7 +4969,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:ActivityType" />
+                              fixed="urn:bro:bhrgt:ActivityType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -4988,7 +4988,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:MixingType" />
+                              fixed="urn:bro:bhrgt:MixingType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5007,7 +5007,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:RollingMethod" />
+                              fixed="urn:bro:bhrgt:RollingMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5026,7 +5026,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Discipline" />
+                              fixed="urn:bro:bhrgt:Discipline" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5045,7 +5045,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:PeatType" />
+                              fixed="urn:bro:bhrgt:PeatType" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5064,7 +5064,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Discolouration" />
+                              fixed="urn:bro:bhrgt:Discolouration" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5083,7 +5083,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:VariationDirection" />
+                              fixed="urn:bro:bhrgt:VariationDirection" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5102,7 +5102,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:VerticalDatum" />
+                              fixed="urn:bro:bhrgt:VerticalDatum" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5121,7 +5121,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:RemovedMaterial" />
+                              fixed="urn:bro:bhrgt:RemovedMaterial" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5140,7 +5140,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:PreTreatment" />
+                              fixed="urn:bro:bhrgt:PreTreatment" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5159,7 +5159,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:Preparation" />
+                              fixed="urn:bro:bhrgt:Preparation" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5178,7 +5178,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SpecimenShape" />
+                              fixed="urn:bro:bhrgt:SpecimenShape" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5197,7 +5197,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:WallFrictionCorrectionMethod" />
+                              fixed="urn:bro:bhrgt:WallFrictionCorrectionMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5216,7 +5216,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:ExcavatedMaterial" />
+                              fixed="urn:bro:bhrgt:ExcavatedMaterial" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5235,7 +5235,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SandMedianClass" />
+                              fixed="urn:bro:bhrgt:SandMedianClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5254,7 +5254,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SandSortingDegree" />
+                              fixed="urn:bro:bhrgt:SandSortingDegree" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5273,7 +5273,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SandSortingNEN5104" />
+                              fixed="urn:bro:bhrgt:SandSortingNEN5104" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5292,7 +5292,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:VeryCoarseGravelContentClass" />
+                              fixed="urn:bro:bhrgt:VeryCoarseGravelContentClass" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5311,7 +5311,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:LateralSupport" />
+                              fixed="urn:bro:bhrgt:LateralSupport" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5330,7 +5330,7 @@
                 <xs:attribute name="codeSpace"
                               type="xs:anyURI"
                               use="required"
-                              fixed="urn:bro:bhrg:SaltCorrectionMethod" />
+                              fixed="urn:bro:bhrgt:SaltCorrectionMethod" />
             </xs:restriction>
         </xs:simpleContent>
     </xs:complexType>
@@ -5346,7 +5346,7 @@
                         maxOccurs="1"
                         name="objectRegistrationTime"
                         nillable="false"
-                        type="brocom:DatePeriodType" />
+                        type="xs:dateTime" />
             <xs:element name="registrationStatus"
                         minOccurs="1"
                         maxOccurs="1"
@@ -5362,12 +5362,12 @@
                         maxOccurs="1"
                         name="latestAdditionTime"
                         nillable="false"
-                        type="brocom:DatePeriodType" />
+                        type="xs:dateTime" />
             <xs:element minOccurs="0"
                         maxOccurs="1"
                         name="registrationCompletionTime"
                         nillable="false"
-                        type="brocom:DatePeriodType" />
+                        type="xs:dateTime" />
             <xs:element name="corrected"
                         type="brocom:IndicationYesNoType"
                         minOccurs="1"
@@ -5376,7 +5376,7 @@
                         maxOccurs="1"
                         name="latestCorrectionTime"
                         nillable="false"
-                        type="brocom:DatePeriodType" />
+                        type="xs:dateTime" />
             <xs:element name="underReview"
                         type="brocom:IndicationYesNoType"
                         minOccurs="1"
@@ -5385,7 +5385,7 @@
                         maxOccurs="1"
                         name="underReviewTime"
                         nillable="false"
-                        type="brocom:DatePeriodType" />
+                        type="xs:dateTime" />
             <xs:element name="deregistered"
                         type="brocom:IndicationYesNoType"
                         minOccurs="1"
@@ -5394,7 +5394,7 @@
                         maxOccurs="1"
                         name="deregistrationTime"
                         nillable="false"
-                        type="brocom:DatePeriodType" />
+                        type="xs:dateTime" />
             <xs:element name="reregistered"
                         type="brocom:IndicationYesNoType"
                         minOccurs="1"
@@ -5403,7 +5403,7 @@
                         maxOccurs="1"
                         name="reregistrationTime"
                         nillable="false"
-                        type="brocom:DatePeriodType" />
+                        type="xs:dateTime" />
         </xs:sequence>
     </xs:complexType>
     <xs:complexType name="ReportHistoryType">
@@ -5448,7 +5448,7 @@
                 <xs:annotation>
                     <xs:appinfo>
                         <CodeListName>CRS</CodeListName>
-                        <CodeListURI>urn:bro:bhrgt:CRS</CodeListURI>
+                        <CodeListURI>urn:bro:bhrgtt:CRS</CodeListURI>
                     </xs:appinfo>
                 </xs:annotation>
             </xs:element>

@@ -1,7 +1,24 @@
 Changelog
 
 ----------------------------
-Versie 1.0.1 - 16.11.2026
+Versie 1.0.3  - 07.12.2026
+----------------------------
+Overige bijwerkingen:
+- in berichtencatalogus 2 mappen opgemaakt voor versie 2.1 en 3.0. Nieuwe voorbeeldberichten uigifte zijn daar geplaatst (zie path "./berichtencatalogus/3.0/uitgifteservice/").
+
+Voor dsbhr-gt-messages:
+- typofout in datatype van descriptionProcedure bijgewerkt.
+- dateTime toegevoegd in plaats van DatePeriod.
+
+voor bhrgtcommon:
+-  urn bijgewerkt van bhrg naar bhrgt
+- dateTime toegevoegd in plaats van DatePeriod.
+
+voor voorbeeldberichten uitgifte:
+- bijgewerkt complex type, dateTime.
+
+----------------------------
+Versie 1.0.2  - 16.11.2026
 ----------------------------
 Voor dsbhr-gt-messages en isbhr-gt-messages:
 - namespace bijgewerkt van dsbhrgt naar dsbhr-gt en van isbhgt naar isbhr-gt (waar nodig)
