@@ -1,6 +1,11 @@
 Changelog
 
 ----------------------------
+Versie 1.0.4  - 16.12.2026
+----------------------------
+- Voor voorbeeldberichten inname een map (3.0/innameservice) gemaakt in berichtencatalogus en namespaces zijn al bijgewerkt. Inhoud van voorbeeldberichten is nog niet.
+
+----------------------------
 Versie 1.0.3  - 07.12.2026
 ----------------------------
 Overige bijwerkingen:
